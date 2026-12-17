@@ -2,6 +2,7 @@
 
 A comprehensive networking project combining a simulated multi-branch corporate network with lightweight Python network automation scripts.
 
+
 ---
 
 ## 1. Multi-Branch Network Lab (Cisco Packet Tracer)
@@ -15,6 +16,12 @@ Designed and configured a multi-branch network (**HQ and Branch**) in Cisco Pack
 
 ### Topology
 ![Topology](Topology.png)
+
+### Verification (Intranet & SSH)
+![Intranet Browser](Intranet-browser.png)
+![SSH Test](ssh-test.webp)
+
+
 
 ---
 
