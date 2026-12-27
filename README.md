@@ -1,40 +1,31 @@
 # Multi-Branch Network Lab & Automation Toolkit
 
-A comprehensive networking project combining a simulated multi-branch corporate network with lightweight Python network automation scripts.
-
-
----
+مشروع شبكات يجمع بين محاكاة شبكة مؤسسية متعددة الفروع في **Cisco Packet Tracer** وأدوات تشخيص وأتمتة خفيفة بلغة **Python**.
 
 ## 1. Multi-Branch Network Lab (Cisco Packet Tracer)
+تصميم وتنفيذ شبكة تربط بين **HQ** و**Branch** باستخدام **VLANs**، **Router-on-a-Stick**، **DHCP**، **DNS**، **Static Routing**، و**Extended ACL**.
 
-Designed and configured a multi-branch network (**HQ and Branch**) in Cisco Packet Tracer with automated IP addressing, internal services, and secure remote management.
+### Addressing & Highlights
+- **HQ:** VLAN 10 (`192.168.10.0/24`), VLAN 20 (`192.168.20.0/24`), VLAN 99 (`192.168.99.0/24` — `www.company.local` على `192.168.99.10`).
+- **Inter-Router Link:** `192.168.2.0/24` (`R0-HQ`: `.1` | `R1-BR`: `.2`).
+- **Branch:** `192.168.3.0/24` (`POOL-BR-30`) بعد تنظيف تعارضات `R1-BR` والسويتشات.
+- **Security:** تفعيل `ACL-LAN-10` لعزل الإدارة (وفي النسخة المرجعية السابقة: SSH/RSA 2048 وتعطيل Telnet).
 
-### Key Features
-* **Routing & DHCP**: Connected `192.168.1.0/24` and `192.168.3.0/24` subnets with automatic IP and DNS distribution via DHCP.
-* **Internal Web & DNS**: Hosted an intranet site (`www.company.local` on `192.168.1.5`) accessible across branches.
-* **Security**: Enabled encrypted SSH (RSA 2048) on routers and disabled insecure Telnet.
+### Screenshots (Current Lab)
+- `01-topology.png` — المخطط الكامل للشبكة.
+- `02-hq-vlans-trunk.webp` — `VLANs` و`Trunking` على `SW-HQ-LAN`.
+- `03-hq-routing-interfaces.webp` — واجهات وتوجيه `R0-HQ`.
+- `04-branch-acl-dhcp-routing.webp` — توجيه `R1-BR`، `DHCP Pools`، `ACL-LAN-10`، واختبار العزل.
+- `05-branch-dns-ping.webp` — اختبار الاتصال ونجاح `ping www.company.local` من `PC4`.
 
-### Topology
-![Topology](Topology.png)
+### Lab & Reference Files
+- `v2-enterprise-vlans-acl.pkt` — ملف المحاكاة النهائي.
+- `R0-HQ-config.txt` / `R1-Branch-config.txt` — نسخ إعدادات مرجعية.
+- `Topology.png` / `Intranet-browser.png` / `ssh-test.webp` / `first real project.pkt` — لقطات وملفات النسخة المرجعية السابقة.
 
-### Verification (Intranet & SSH)
-![Intranet Browser](Intranet-browser.png)
-![SSH Test](ssh-test.webp)
-
-
-
----
-
-## 2. Network Automation Toolkit (Python Scripts)
-
-Lightweight Python scripts built for network diagnostics, reachability monitoring, and port scanning.
-
-### Tools Included
-* **`host_monitor.py`**: Pings target hosts (`127.0.0.1`, `1.1.1.1`, `8.8.8.8`), measures round-trip latency, and appends timestamped logs to `monitor_log.txt`.
-* **`port_scanner.py`**: Resolves an IP/hostname and scans common TCP ports (`21`, `22`, `23`, `25`, `53`, `80`, `110`, `143`, `443`, `445`, `3389`).
-
-### Execution Screenshot
-![Automation Toolkit Execution](image.png)
+## 2. Network Automation Toolkit (Python)
+- `host_monitor.py`: فحص الوصول إلى `127.0.0.1` و`1.1.1.1` و`8.8.8.8` وتسجيل النتائج مع الطابع الزمني في `monitor_log.txt`.
+- `port_scanner.py`: تحليل المضيف/العنوان وفحص منافذ TCP الشائعة (`21, 22, 23, 25, 53, 80, 110, 143, 443, 445, 3389`).
 
 ### Usage
 ```bash
