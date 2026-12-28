@@ -12,7 +12,7 @@ Designed and verified a multi-site network connecting **HQ** and **Branch** usin
 - **Security:** `ACL-LAN-10` isolating management traffic (legacy reference lab: SSH/RSA 2048, Telnet disabled).
 
 ### Verification Screenshots
-![Topology](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/01-topology.png)
+https://github.com/rayor4/Enterprise-Network-Lab/blob/main/Intranet-browser.png
 ![HQ VLANs and Trunking](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/02-hq-vlans-trunk.webp)
 ![HQ Routing and Interfaces](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/03-hq-routing-interfaces.webp)
 ![Branch Routing, DHCP, and ACL](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/04-branch-acl-dhcp-routing.webp)
