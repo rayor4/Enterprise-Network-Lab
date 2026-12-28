@@ -13,17 +13,17 @@ Addressing & Highlights
 - Branch: "192.168.3.0/24" ("POOL-BR-30") after cleaning "R1-BR" and switch conflicts.
 - Security: "ACL-LAN-10" isolating management traffic (legacy reference lab: SSH/RSA 2048, Telnet disabled).
 
-Verification Screenshots
+### Verification Screenshots
 
-"Network Topology" (https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B01-topology.png)
+![Network Topology](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B01-topology.png)
 
-"HQ VLANs and Trunking" (https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B02-hq-vlans-trunk.webp)
+![HQ VLANs and Trunking](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B02-hq-vlans-trunk.webp)
 
-"HQ Routing and Interfaces" (https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B03-hq-routing-interfaces.webp)
+![HQ Routing and Interfaces](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B03-hq-routing-interfaces.webp)
 
-"Branch Routing, DHCP, and ACL" (https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B04-branch-acl-dhcp-routing.webp)
+![Branch Routing, DHCP, and ACL](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B04-branch-acl-dhcp-routing.webp)
 
-"Branch DNS and Ping" (https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B05-branch-dns-ping.webp)
+![Branch DNS and Ping](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/%E2%80%8B05-branch-dns-ping.webp)
 
 Direct Screenshot Links
 
