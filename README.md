@@ -12,11 +12,11 @@ Designed and verified a multi-site network connecting **HQ** and **Branch** usin
 - **Security:** `ACL-LAN-10` isolating management traffic (legacy reference lab: SSH/RSA 2048, Telnet disabled).
 
 ### Verification Screenshots
-![Topology](./01-topology.png)
-![HQ VLANs and Trunking](./02-hq-vlans-trunk.webp)
-![HQ Routing and Interfaces](./03-hq-routing-interfaces.webp)
-![Branch Routing, DHCP, and ACL](./04-branch-acl-dhcp-routing.webp)
-![Branch DNS and Ping](./05-branch-dns-ping.webp)
+![Topology](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/01-topology.png)
+![HQ VLANs and Trunking](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/02-hq-vlans-trunk.webp)
+![HQ Routing and Interfaces](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/03-hq-routing-interfaces.webp)
+![Branch Routing, DHCP, and ACL](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/04-branch-acl-dhcp-routing.webp)
+![Branch DNS and Ping](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/05-branch-dns-ping.webp)
 
 ### Lab & Reference Files
 - `v2-enterprise-vlans-acl.pkt` — Final Packet Tracer lab.
