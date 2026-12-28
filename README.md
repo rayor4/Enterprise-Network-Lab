@@ -12,16 +12,18 @@ Designed and verified a multi-site network connecting **HQ** and **Branch** usin
 - **Security:** `ACL-LAN-10` isolating management traffic (legacy reference lab: SSH/RSA 2048, Telnet disabled).
 
 ### Verification Screenshots
-https://github.com/rayor4/Enterprise-Network-Lab/blob/main/Intranet-browser.png
+![Topology](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/01-topology.png)
 ![HQ VLANs and Trunking](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/02-hq-vlans-trunk.webp)
 ![HQ Routing and Interfaces](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/03-hq-routing-interfaces.webp)
 ![Branch Routing, DHCP, and ACL](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/04-branch-acl-dhcp-routing.webp)
 ![Branch DNS and Ping](https://raw.githubusercontent.com/rayor4/Enterprise-Network-Lab/main/05-branch-dns-ping.webp)
 
+- Direct links: [01-topology.png](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/01-topology.png) · [02-hq-vlans-trunk.webp](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/02-hq-vlans-trunk.webp) · [03-hq-routing-interfaces.webp](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/03-hq-routing-interfaces.webp) · [04-branch-acl-dhcp-routing.webp](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/04-branch-acl-dhcp-routing.webp) · [05-branch-dns-ping.webp](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/05-branch-dns-ping.webp)
+
 ### Lab & Reference Files
 - `v2-enterprise-vlans-acl.pkt` — Final Packet Tracer lab.
 - `R0-HQ-config.txt` / `R1-Branch-config.txt` — Reference router configs.
-- `Topology.png` / `Intranet-browser.png` / `ssh-test.webp` / `first real project.pkt` — Legacy reference files.
+- `Topology.png` / [Intranet-browser.png](https://github.com/rayor4/Enterprise-Network-Lab/blob/main/Intranet-browser.png) / `ssh-test.webp` / `first real project.pkt` — Legacy reference files.
 
 ## 2. Network Automation Toolkit (Python)
 - `host_monitor.py`: Pings `127.0.0.1`, `1.1.1.1`, and `8.8.8.8`, measures latency, and logs timestamps to `monitor_log.txt`.
